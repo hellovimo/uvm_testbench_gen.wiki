@@ -6,6 +6,8 @@
    + [4.1. What it offers](#41-What-it-offers)
    + [4.2. What it doesn't offer](#42-What-it-doesnt-offer)
 - [5. Detailed Tool Operations and Steps To Run](#5-Detailed-Tool-Operations-and-Steps-To-Run)
+   + [5.1 Single UVM Component/Object generation](#51-Single-UVM-ComponentObject-generation)
+   + [5.2 Complete UVM Testbench](#52-Complete-UVM-Testbench)
 - [6. Thank You !](#6-Thank-You-)
 ##
 
@@ -48,7 +50,10 @@ This tools offer GUI interface to develop the individual UVM components or the e
 
 ## 5. Detailed Tool Operations and Steps To Run
 
-Coming Soon !
+The tool provide the user with options to generate single UVM Component/Object or complete UVM testbench. Detailed functionality of the tool is described in the sections below.
+
+### 5.1 Single UVM Component/Object generation
+### 5.2 Complete UVM Testbench
 
 ## 6. Thank You !
 
