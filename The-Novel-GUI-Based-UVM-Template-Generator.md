@@ -1,12 +1,12 @@
 ## Table of Contents
-1. [Motivation For Creating This UVM Template Generator](#Motivation-For-Creating-This-UVM-Template-Generator)
-2. [Why We Need This ?](#Why-We-Need-This-?)
-3. [Languages Used To Create This Application](#Languages-Used-To-Create-This-Application)
-4. [What the Tool Offer's And What Not](#What-the-Tool-Offer's-And-What-Not)
-   + 4.1. [What it offers](#What-it-offers)
-   + 4.2. [What it doesn't offer](#What-it-doesn't-offer)
-5. [Detailed Tool Operations and Steps To Run](#Detailed-Tool-Operations-and-Steps-To-Run)
-6. [Thank You !](#Thank-You-!)
+- [1. Motivation For Creating This UVM Template Generator](#1-Motivation-For-Creating-This-UVM-Template-Generator)
+- [2. Why We Need This ?](#2-Why-We-Need-This-?)
+- [3. Languages Used To Create This Application](#Languages-Used-To-Create-This-Application)
+- [4. What the Tool Offer's And What Not](#What-the-Tool-Offer's-And-What-Not)
+   + [4.1. What it offers](#41-What-it-offers)
+   + [4.2. What it doesn't offer](#42-What-it-doesn't-offer)
+- [5. Detailed Tool Operations and Steps To Run](#5-Detailed-Tool-Operations-and-Steps-To-Run)
+- [6. Thank You !](#6-Thank-You-!)
 ##
 
 ## 1. Motivation For Creating This UVM Template Generator
