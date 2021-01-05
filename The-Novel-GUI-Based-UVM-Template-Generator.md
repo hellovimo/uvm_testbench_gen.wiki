@@ -52,8 +52,8 @@ This tools offer GUI interface to develop the individual UVM components or the e
 
 The tool provide the user with options to generate single UVM Component/Object or complete UVM testbench. Detailed functionality of the tool is described in the sections below.
 
-### [5.1 Single UVM Component/Object generation](#https://github.com/hellovimo/uvm_testbench_gen/wiki/Detailed-Tool-Operation-For-Generating-Single-UVM-Component-Object)
-### [5.2 Complete UVM Testbench](#https://github.com/hellovimo/uvm_testbench_gen/wiki/Detailed-Tool-Operation-For-Generating-Complete-UVM-Testbench)
+### [5.1 Single UVM Component/Object generation](https://github.com/hellovimo/uvm_testbench_gen/wiki/Detailed-Tool-Operation-For-Generating-Single-UVM-Component-Object)
+### [5.2 Complete UVM Testbench](https://github.com/hellovimo/uvm_testbench_gen/wiki/Detailed-Tool-Operation-For-Generating-Complete-UVM-Testbench)
 
 ## 6. Thank You !
 
