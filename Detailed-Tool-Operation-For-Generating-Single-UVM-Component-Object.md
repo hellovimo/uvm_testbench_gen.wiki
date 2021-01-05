@@ -22,3 +22,10 @@ The UVM template generator provides the user to generate,
 
 * Below is the filled in state for the Agent component.
   
+  <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/4_uvmtbg_sc_agentfilledview.JPG" width="700" height="400"/>
+
+* Once all the information is entered, all the user needs to do is click the "GENERATE CODE" button and then the tool will generate all the required UVM templates related to this agent component as shown below. The user can exit the tool by clicking the "EXIT CODE GENERATOR" or by clicking the other buttons to generate different templates.
+
+  <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/5_uvmtbg_sc_agentfilegen.JPG" width="600" height="300" />
+
+* Below snapshot shows the code snippet for the agent component. Similarly the other components contains the required UVM templates.
