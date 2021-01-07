@@ -40,7 +40,7 @@
 
 The UVM template generator provides the user to generate,
 - Single UVM Components.
-- Single and Multi Env VIP as shown below.
+- Single and Multi Env VIP as shown in Figure 1 below.
 
 <p align="center">
   <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_mainpage.JPG"/>
@@ -49,9 +49,12 @@ The UVM template generator provides the user to generate,
 
 ## 3. Building Single or Multi Env VIP
 
-The moment user clicks the 'Single & Multi Env VIP' button, the following below tool layout opens up,
-
+The moment user clicks the 'Single & Multi Env VIP' button, the following tool layout opens up as shown in Figure 2 below,
+<p align="center">
   <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guisppage.JPG"/>
+</p>
+<p align="center">Figure 2</p>
+
 
 The user can click either the 'GUI Approach' or the 'Load Spreadsheet Approach' to create the required environment skeleton files.
 
@@ -59,9 +62,12 @@ The user can click either the 'GUI Approach' or the 'Load Spreadsheet Approach' 
 
 ### 4.1. Initial Layout
 
-When the user clicks the 'GUI Approach' button, the tool pops open the below layout snapshot ,
+When the user clicks the 'GUI Approach' button, the tool pops open the layout snapshot as shown in Figure 3 below,
 
+<p align="center">
   <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage1.JPG"/>
+</p>
+<p align="center">Figure 3</p>
 
 ### 4.2. Loading the Environment Details
 
@@ -74,18 +80,29 @@ The tool provides the following entries to input details about the environment w
   * Format: (Parent Environment Name)/(Environment Name)
   * As this will be a single environment or the top level environment, the 'Parent Environment' should be named as 'top'.
   * Eg: top,aloha - Here the Parent Name is 'top' and the Environment name is 'aloha' or top,aloha:3 - Here the Environment name is 'aloha', followed by N-Instance of the environment.
-  * Below is the snapshot of the tool with the Env Name entered.
+  * Below Figure 4 is the snapshot of the tool with the Env Name entered.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage2.JPG"/>
+</p>
+<p align="center">Figure 4</p>
 
 #### 4.2.2. Entering the Sub Env Name
 
 * How Many Sub Env You Want To Create: This entry is provided for the user to enter the Sub-Environment details if there is any under the Environment. The user can enter N-Number of Sub-Environments and also N-Instance of the same sub environment.
   * Format: (Number of Sub-Env),(Name Of The Sub-Env) or (Number of Sub-Env),(Name Of The Sub-Env):(Number of Instance Of the Environment)
   * Eg: 1,maui or 2,maui,kawai or 1,maui:5
-  * Below is the snapshot of the tool with the Sub-Env details Entered [Left: With Single Instance Sub-Env, Right: With Multi Instance Sub-Env].
+  * Below is the snapshot of the tool with the Sub-Env details Entered [Figure 5: With Single Instance Sub-Env, Figure 6: With Multi Instance Sub-Env].
 
-<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage3.JPG" width="600" height="200"/><img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage4.JPG" width="600" height="200"/>
+<p align="center">
+<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage3.JPG"/>
+</p>
+<p align="center">Figure 5</p>
+
+<p align="center">
+<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage4.JPG"/>
+</p>
+<p align="center">Figure 6</p>
 
 #### 4.2.3. Entering the Agent Details
 
@@ -96,9 +113,12 @@ The tool provides the following entries to input details about the environment w
   * Once you enter into the agent entry window, make sure you provide the required details before you hop out.
   * The moment user clicks the entry window, enters the required details and move "out of focus" of the entry space, the tool internally takes in the details entered by the user.
     [Move 'out of focus' meaning: When the user types/enters the 'tab' button or when the user 'clicks' the cursor outside of the tool]
-  * Based on the details entered the tool "pops-up" a new layout to provide the required details for the Agent. Below is the snapshot of the pop-up window.
+  * Based on the details entered the tool "pops-up" a new layout to provide the required details for the Agent. Below Figure 7 is the snapshot of the pop-up window.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage5.JPG"/>
+</p>
+<p align="center">Figure 7</p>
 
   * The user can provide N-Number of driver based on the requirement
   * Format: (Number of Driver),(Name of the Driver Components)
@@ -108,48 +128,76 @@ The tool provides the following entries to input details about the environment w
   * Format: (Number of Monitor),(Name of the Monitor Components)
   * Eg: 1,amon or 2,amon,amon1
 
-  * In the above snapshot you can see the option for 'Choose The Type Of Interface' is in default state as the user hasn't provided any details about the required driver.
-  * NOTE/CAREFUL: The Entry window for 'Enter Required Number of Driver~Sequencer' is also a "FOCUSED OUT" widget. The moment user enters the details about the 'driver', the tool automatically understand and takes in the required interface details for the driver provided.
+  * In the above Figure 7 you can see the option for 'Choose The Type Of Interface' is in default state as the user hasn't provided any details about the required driver.
+  * NOTE/CAREFUL: The Entry window for 'Enter Required Number of Driver~Sequencer' is also a "FOCUSED OUT" widget. The moment user enters the details about the 'driver', the tool automatically understand and takes in the required interface details for the driver provided as shown in the below Figure 8.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage6.JPG"/>
+</p>
+<p align="center">Figure 8</p>
 
   * The tool knows based on the number of driver details entered, the tool needs to take the required interface details.
-  * Once you choose the interface details for the first driver, the user needs to click the 'NEXT INTF CONFIG' button to proceed further to provide the details for the next driver Interface as shown below.
+  * Once you choose the interface details for the first driver, the user needs to click the 'NEXT INTF CONFIG' button to proceed further to provide the details for the next driver Interface as shown below in Figure 9.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage7.JPG"/>
+</p>
+<p align="center">Figure 9</p>
 
   * The tool provides the user with option to go back and forth to enter/change the type of interface choose for the required driver by clicking 'PREVIOUS INTF CONFIG'.
   * Once the user is sure about entering the required interface details, the user needs to click the 'SAVE INTF CONFIG' button to save the interface details for that particular driver['s] in the database.
-  * After the user clicks the 'SAVE INTF CONFIG' button, based on the number of agents entered, the tool knows whether to close the Agent Window or provide the option 'NEXT AGENT CONFIGURATION' as shown below.
+  * After the user clicks the 'SAVE INTF CONFIG' button, based on the number of agents entered, the tool knows whether to close the Agent Window or provide the option 'NEXT AGENT CONFIGURATION' as shown below in Figure 10.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage8.JPG"/>
+</p>
+<p align="center">Figure 10</p>
 
   * Once the user clicks the 'NEXT AGENT CONFIGURATION' button, the below snapshot opens providing user to enter the details about next agent. Also the tool provides option for user to go back to the previous agent details by clicking 'PREVIOUS AGENT CONFIGURATION' if he wanted to modify any details.
-  * Once the user finishes entering the details for all the agents, the user needs to click the 'DONE AGENT CONFIGURATION' to store the agent details in the database. By clicking so, the tool saves the details and closes the Agent Window.
+  * Once the user finishes entering the details for all the agents, the user needs to click the 'DONE AGENT CONFIGURATION' as show in Figure 11 below to store the agent details in the database. By clicking so, the tool saves the details and closes the Agent Window.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage9.JPG"/>
+</p>
+<p align="center">Figure 11</p>
 
 #### 4.2.4. Entering the Environment Monitor Details
 
 * How Many Monitors You Want To Create: This entry is provided for user to record details about environment level monitors used. User can provide N number of monitor's based on the requirement.
 * Format: (Number of Monitors),(Name of the Monitor Components)
-* Eg: 1,amon or 2,amon1,amon2.
+* Eg: 1,amon or 2,amon1,amon2 as show in the Figure 12 below.
 * Also the user is provided with option to create N-Instance of the same monitor based on the requirement.
-* Format: <Number of Monitors>,<Name of the Monitor Components>:<N-Instance of the Same Monitor>.
+* Format: (Number of Monitors),(Name of the Monitor Components):(N-Instance of the Same Monitor).  
+* Eg: 1,amon:2 as shown in the Figure 13 below.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage10.JPG"/>
+</p>
+<p align="center">Figure 12</p>
+
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage11.JPG"/>
+</p>
+<p align="center">Figure 13</p>
 
 #### 4.2.5. Entering the Environment Scoreboard Details
 
 * How Many Scoreboards You Want To Create: This entry is provided for user to record details about scoreboards. User can provide N number of scoreboards based on the requirement.
 * Format: (Number of Scoreboards),(Name of the Scoreboard Components)
-* Eg: 1,ascb or 2,ascb1,ascb2.
+* Eg: 1,ascb or 2,ascb1,ascb2 as shown in the below Figure 14.
 * Also the user is provided with option to create N-Instance of the same scoreboard based on the requirement.
-* Format: <Number of Scoreboards>,<Name of the Scoreboard Components>:<N-Instance of the Same Scoreboard>.
+* Format: (Number of Scoreboards),(Name of the Scoreboard Components):(N-Instance of the Same Scoreboard).
+* Eg: 1,ascb:3 as shown in the below Figure 15.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage12.JPG"/>
+</p>
+<p align="center">Figure 14</p>
+
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage13.JPG"/>
+</p>
+<p align="center">Figure 15</p>
 
 #### 4.2.6. Entering Environment Interface Details
 
@@ -157,44 +205,67 @@ The tool provides the following entries to input details about the environment w
 * Format: (Number Of Environment Interface),(Name of the Interface Files)
 * Eg: 1,aintf or 2,aintf1,aintf2
 * NOTE/CAREFUL: The Entry window for "How Many Env Interface To Create" is a 'FOCUSED OUT' entry window.
-  * The moment user enters the required details and come out of the layout, the tool opens up a new layout taking the environment interface details as shown below.
+  * The moment user enters the required details and come out of the layout, the tool opens up a new layout taking the environment interface details as shown below in Figure 16.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage14.JPG"/>
+</p>
+<p align="center">Figure 16</p>
 
   * Once entering the required interface details, the user needs to click the 'SAVE INTF CONFIG' button to store the interface info into the database.
 
 #### 4.2.7. Entering the Environment Directory Path Details
 
 * Specify The Environment Directory Path: Here user need to provide the details about where the environment files needs to be created or it points to place where the environment files exists if the environment component already exists.
-* If the user wants to create / [files already exists] in the current directory, the tool by default have the option typed as 'pwd'. Else user can right click the entry window, so that a new pop-up window opens, where in you can choose the required directory location as shown below.
+* If the user wants to create / [files already exists] in the current directory, the tool by default have the option typed as 'pwd'. Else user can right click the entry window, so that a new pop-up window opens, where in you can choose the required directory location as shown below Figure 17.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage15.JPG"/>
+</p>
+<p align="center">Figure 17</p>
 
 #### 4.2.8. Configuring the Monitor-Scoreboard Connectivity in the Matrix
 
 * Once the user has entered the required environment level component details, the user also need to make sure the connectivity between monitor & scoreboard needs to be done if any exists.
-* The user is provided with button called 'ENV SETUP' and when the user clicks the button, the tool automatically pops-up a new 'Environment Setup Window'.
+* The user is provided with button called 'ENV SETUP' and when the user clicks the button, the tool automatically pops-up a new 'Environment Setup Window' as shown in the below Figure 18.
 * In this window, the tool collects the details about all the monitors and the scoreboards used inside the respective environment and lays out as a cross matrix. So that the user can connect the required monitor to the corresponding scoreboard with N-number of ports.
-* Below is the snapshot [left] of the window that pops-up when the button is clicked.
+* Below is the snapshot [Figure 19] of the window that pops-up when the button is clicked.
 
-<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage16.JPG" width="300" height="250"/><img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage17.JPG" width="900" height="250"/>
+<p align="center">
+<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage16.JPG"/>
+</p>
+<p align="center">Figure 18</p>
+
+<p align="center">
+<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage17.JPG"/>
+</p>
+<p align="center">Figure 19</p>
 
 * Once after entering all the required connectivity details as shown in the above snapshot [right] and when the user clicks the 'STORE PORT' button, the tool takes the user back to the default window state. Finally, the user need click the 'SAVE ENV SETUP' to store the details into the tool and the particular connectivity matrix table closes.
 * This mainly helps in configuring the connectivity between monitor & scoreboard within the particular environment. How about connectivity components across the environment ??
-* Once after configuring the connectivity details for each environment, the tool finally pops-up/provides option to user called 'FINAL ENV SETUP', where in the user is provided with the matrix table to configure the connection between components across multiple environment as in the snapshot shown below. Here you can see the matrix table is loaded with details about components across multiple environment and based on the requirement the respective connection can be done.
+* Once after configuring the connectivity details for each environment, the tool finally pops-up/provides option to user called 'FINAL ENV SETUP', where in the user is provided with the matrix table to configure the connection between components across multiple environment as in the snapshot shown below in Figure 20. Here you can see the matrix table is loaded with details about components across multiple environment and based on the requirement the respective connection can be done.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage18.JPG"/>
+</p>
+<p align="center">Figure 20</p>
 
 #### 4.2.9. Final Steps To Generate The Code
 
-* Once the user has finished entering all the required details of the environment [or multi environment] and the connectivity information, the tool is provided with the button called 'DONE ENV CFG' as shown below.
+* Once the user has finished entering all the required details of the environment [or multi environment] and the connectivity information, the tool is provided with the button called 'DONE ENV CFG' as shown below Figure 21.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage19.JPG"/>
+</p>
+<p align="center">Figure 21</p>
 
-* Once the user clicks the 'DONE ENV CFG' button, the tool takes the user to the final layout with the buttons such as 'RETURN TO MAIN MENU, GENERATE CODE or EXIT CODE GENERATOR'.
+* Once the user clicks the 'DONE ENV CFG' button, the tool takes the user to the final layout with the buttons such as 'RETURN TO MAIN MENU, GENERATE CODE or EXIT CODE GENERATOR' as show in the below Figure 22.
 * Based on what needs to be done, user can click the 'GENERATE CODE' to go ahead and build/create all the required templates for the environment or if user wanted to re-started entering/loading the details, user can click the 'RETURN TO MAIN MENU' or if the user wanted to close the tool, then the user can click the 'EXIT CODE GENERATOR' button.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage20.JPG"/>
+</p>
+<p align="center">Figure 22</p>
 
 * Once the user clicks the 'GENERATE CODE' button, the tool starts building all the required directory structures, component files, etc., as specified in the section 7. Directory Structure.
 * One key important thing that gets generated when the tool dumps out is the 'environment configuration dump' inside the 'guidocs' directory. This configuration spreadsheet contains the entire details about what environment the user created, so that the same spread sheet can be re-used for enhancing the environment structure.
@@ -203,29 +274,41 @@ The tool provides the following entries to input details about the environment w
 
 #### 5.1 Initial Layout
 
-* When the user clicks the 'LOAD SPREADSHEET APPROACH' button, the tools pops-up with the layout as shown below.
+* When the user clicks the 'LOAD SPREADSHEET APPROACH' button, the tools pops-up with the layout as shown below in Figure 23.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage21.JPG"/>
+</p>
+<p align="center">Figure 23</p>
 
 #### 5.2. How To Load The Spread-Sheet
 
-* User need to right click on the respective entry window, which allows the tool to pop open the directory traversing window as shown below,
+* User need to right click on the respective entry window, which allows the tool to pop open the directory traversing window as shown below in Figure 24.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage22.JPG"/>
+</p>
+<p align="center">Figure 24</p>
 
 * The user can either input the path for the spreadsheet which contains the environment details, or pass the sheet name along with the spread-sheet to load the specific file.
 * Format: (Spreadsheet Root Path) or (Spreadsheet Root Path),(Sheet Name)
-* Once after entering the required spreadsheet, the user needs to click the button 'PARSE SPREADSHEET'. Clicking so the tool internally ready the details of the environment provided in the spread-sheet and opens up the GUI tool with the details loaded up as shown below.
+* Once after entering the required spreadsheet, the user needs to click the button 'PARSE SPREADSHEET'. Clicking so the tool internally ready the details of the environment provided in the spread-sheet and opens up the GUI tool with the details loaded up as shown below in Figure 25.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage23.JPG"/>
+</p>
+<p align="center">Figure 25</p>
 
 * So that the user can add/edit new components onto the environment using the new techniques which will be detailed below.
 
 #### 5.3. Spreadsheet Layout
 
-* Below is the snapshot of the spread-sheet which will be used to store the environment details while creating the templates using the GUI approach or the user can manually enter the details in the spreadsheet and load up in the tool to iterate over the same.
+* Below Figure 26 is the snapshot of the spread-sheet which will be used to store the environment details while creating the templates using the GUI approach or the user can manually enter the details in the spreadsheet and load up in the tool to iterate over the same.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage24.JPG"/>
+</p>
+<p align="center">Figure 26</p>
 
 * The above snapshot shows the following entries in which the user can enter required environment details.
 * Environment No: Just default number followed in the spreadsheet starting with 0 as the starting number.
@@ -272,13 +355,21 @@ The tool provides the following entries to input details about the environment w
   * Open the tool, choose the 'Single & Multi Env VIP'.
   * Then choose the 'Load Spreadsheet Approach' option.
   * Choose the required spreadsheet [& sheet] for the respective environment in which you wanted to add connections and press 'PARSE SPREADSHEET'.
-  * Once parsed, go to the respective environment or the last environment and press the 'ENV SETUP' button as shown below.
+  * Once parsed, go to the respective environment or the last environment and press the 'ENV SETUP' button as shown below in Figure 27.
   * Choose the respective drop down option to add the required ports. Follow the syntax as given below to enter the name of the ports for going to newly created one in existing environment.
   * Format: (Port Name)__c
-  * NOTE: That is 'double underscore' after the port name followed by c. So, that the tool is being indicated saying, this is a new port which is going to be created and connected between respective monitor and scoreboard.
+  * NOTE: That is 'double underscore' after the port name followed by c. So, that the tool is being indicated saying, this is a new port which is going to be created and connected between respective monitor and scoreboard as shown in the below Figure 28.
   * Once the required port detail is entered, press 'STORE PORT' → 'SAVE ENV SETUP'→ 'DONE ENV CFG'→ 'GENERATE CODE' to create the new port connectivity and get it added to the environment.
 
-<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage25a.JPG" width="300" height="250"/><img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage25b.JPG" width="300" height="250"/>
+<p align="center">
+<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage25a.JPG"/>
+</p>
+<p align="center">Figure 27</p>
+
+<p align="center">
+<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage25b.JPG"/>
+</p>
+<p align="center">Figure 28</p>
 
 #### 6.2. Adding new Environment Level Monitors and Scoreboard in Already Existing Environment
 
@@ -286,7 +377,7 @@ The tool provides the following entries to input details about the environment w
   * Open the tool, choose the 'Single & Multi Env VIP'.
   * Then choose the 'Load Spreadsheet Approach' option.
   * Choose the required spreadsheet [& sheet] for the respective environment in which you wanted to add new Env monitors and Scoreboard and press 'PARSE SPREADSHEET'.
-  * Once parsed, go to the respective environment and place your cursor in the respective 'How Many Monitors You Want To Create' entry window and follow the below syntax to newly create the monitor [& Scoreboard] to the existing environment.
+  * Once parsed, go to the respective environment and place your cursor in the respective 'How Many Monitors You Want To Create' entry window and follow the below syntax to newly create the monitor [& Scoreboard] to the existing environment as shown below in Figure 29.
 
   * Format/Syntax If user want to Newly Create and Add [Monitor & Scoreboard]: (Component Name)__c
   * NOTE: That is 'double underscore' after the component name followed by c. So that the tool is being indicated saying, user is trying to create new components and add to the respective environment.
@@ -294,7 +385,10 @@ The tool provides the following entries to input details about the environment w
   * Format/Syntax If user want to Just Stitch [i.e. Add] [Monitor & Scoreboard]: (Component Name)__s
   * NOTE: That is 'double underscore' after the component name followed by s. So that the tool is being indicated saying, user is trying to just add already existing components and stitch to the respective environment.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage26.JPG"/>
+</p>
+<p align="center">Figure 29</p>
 
 #### 6.3. Adding Driver/Monitor inside Already Existing Agents and Adding New Agents Into Existing Environments
 
@@ -311,14 +405,25 @@ The tool provides the following entries to input details about the environment w
   * Format/Syntax If user want to Just Stitch [i.e. Add] Agent: (Component Name)__s
   * NOTE: That is 'double underscore' after the component name followed by s. So that the tool is being indicated saying, user is trying to just add already existing components and stitch to the respective environment.
 
-  * The moment user clicks the cursor outside the 'Agent Entry Window', the tool pops-open a new window taking the required Agent related details as shown in the snapshot below. And if the user wanted to add new drivers/monitors into the already existing agent, user need to following the same syntax/format described above.
+  * The moment user clicks the cursor outside the 'Agent Entry Window', the tool pops-open a new window taking the required Agent related details as shown in the snapshot below in Figure 30. And if the user wanted to add new drivers/monitors into the already existing agent, user need to following the same syntax/format described above.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage27.JPG"/>
+</p>
+<p align="center">Figure 30</p>
 
-* When the user adds the new agent, the tool automatically know that it needs to fetch the details for the respective Agent. So, once after traversing across the existing agents, the tool provides the button saying 'NEXT AGENT CONFIGURATION' to go to the next component as shown below [LEFT].
-* Clicking that the tool will take the user to the next newly added agent to enter the required details as shown below [RIGHT].
+* When the user adds the new agent, the tool automatically know that it needs to fetch the details for the respective Agent. So, once after traversing across the existing agents, the tool provides the button saying 'NEXT AGENT CONFIGURATION' to go to the next component as shown below [Figure 31].
+* Clicking that the tool will take the user to the next newly added agent to enter the required details as shown below [Figure 32].
 
-<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage28a.JPG" width="600" height="150"/><img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage28b.JPG" width="600" height="150"/>
+<p align="center">
+<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage28a.JPG"/>
+</p>
+<p align="center">Figure 31</p>
+
+<p align="center">
+<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage28b.JPG"/>
+</p>
+<p align="center">Figure 32</p>
 
 #### 6.4. Adding an Environment as a whole using Create & Stitch or Stitch Process
 
@@ -327,7 +432,7 @@ The tool provides the following entries to input details about the environment w
   * Then choose the 'Load Spreadsheet Approach' option.
   * Choose the required spreadsheet [& sheet] for the respective environment in which you wanted to add a new Sub-Environment and press 'PARSE SPREADSHEET'.
   * Once parsed, go to the respective environment and place your cursor in the respective 'How Many Sub Env You Want To Create' entry window.
-  * If the user decide to add a new Environment into the existing environment, follow the syntax below. Change the respective number of Sub-Env Number and add the required Environment Name and Click the curse outside of the entry window as shown below. NOTE: As explained above, this is a 'FOCUSED OUT' widget and once the user enters the details and steps out, the tool acts based on the details entered.
+  * If the user decide to add a new Environment into the existing environment, follow the syntax below. Change the respective number of Sub-Env Number and add the required Environment Name and Click the curse outside of the entry window as shown below in Figure 33. NOTE: As explained above, this is a 'FOCUSED OUT' widget and once the user enters the details and steps out, the tool acts based on the details entered.
 
   * Format/Syntax If user want to Newly Create and Add Environment: (Environment Name)__c
   * NOTE: That is 'double underscore' after the component name followed by c. So that the tool is being indicated saying, user is trying to create new components and add to the respective environment.
@@ -335,22 +440,40 @@ The tool provides the following entries to input details about the environment w
   * Format/Syntax If user want to Just Stitch [i.e. Add] Environment: (Environment Name)__s
   * NOTE: That is 'double underscore' after the component name followed by s. So that the tool is being indicated saying, user is trying to just add already existing components and stitch to the respective environment.
 
-  * Once the user press the 'NEXT ENV CFG', the tool takes the user to the next newly added environment, where the user can add required environment details in the GUI entry as shown in the snapshot below [RIGHT]
+  * Once the user press the 'NEXT ENV CFG', the tool takes the user to the next newly added environment, where the user can add required environment details in the GUI entry as shown in the snapshot below [Figure 34]
 
-<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage29a.JPG" width="600" height="150"/><img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage29b.JPG" width="600" height="150"/>
+<p align="center">
+<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage29a.JPG"/>
+</p>
+<p align="center">Figure 33</p>
 
-* Or, the user can click the 'LOAD ENV CFG' button to load Environment details from the spreadsheet as shown below. When the user clicks the 'LOAD ENV CFG' button, the tool provide the entry window to choose the required spreadsheet to load.
-* Once the user clicks the 'PARSE ENV CFG' button, the tool loads up the required environment details from the spreadsheet to the tool as shown in the snapshot below[RIGHT]. As you can notice, based on what type of process the user is doing [i.e. using Create & Stitch or Just Stitch], the tool automatically names the sub-environment under the newly getting added environment accordingly i.e. either __c or __s.
+<p align="center">
+<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage29b.JPG"/>
+</p>
+<p align="center">Figure 34</p>
 
-<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage30a.JPG" width="600" height="150"/><img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage30b.JPG" width="600" height="150"/>
+* Or, the user can click the 'LOAD ENV CFG' button to load Environment details from the spreadsheet as shown below. When the user clicks the 'LOAD ENV CFG' button, the tool provide the entry window to choose the required spreadsheet to load as shown in the below Figure 35.
+* Once the user clicks the 'PARSE ENV CFG' button, the tool loads up the required environment details from the spreadsheet to the tool as shown in the snapshot below[Figure 36]. As you can notice, based on what type of process the user is doing [i.e. using Create & Stitch or Just Stitch], the tool automatically names the sub-environment under the newly getting added environment accordingly i.e. either __c or __s.
+
+<p align="center">
+<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage30a.JPG"/>
+</p>
+<p align="center">Figure 35</p>
+<p align="center">
+<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage30b.JPG"/>
+</p>
+<p align="center">Figure 36</p>
 
 * Once the environment details are entered and when the user clicks the 'DONE ENV CFG'→ 'GENERATE CODE' button, the tool goes creates & stitches the new environment into the already existing environment codes and make all the necessary changes in every possible file i.e. environment, config files, packages, list files etc.
 
 ### 7. Directory Structure
 
-Below is an example of the directory structure that gets created when the user creates an entire single [or multiple] environment.
+Below Figure 37 is an example of the directory structure that gets created when the user creates an entire single [or multiple] environment.
 
+<p align="center">
 <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage31.JPG"/>
+</p>
+<p align="center">Figure 37</p>
 
 * Agents directory: This is the default agents directory. Under this directory the user can find all the required agents which the user created under the environment.
 * Env Package File: This is the Environment package which contains the components used underneath the respective environment.
