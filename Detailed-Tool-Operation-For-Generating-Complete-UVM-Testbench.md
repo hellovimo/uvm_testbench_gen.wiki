@@ -23,7 +23,7 @@
   + [6.1. Creating New Connections In Already Existing Environment](#61-Creating-New-Connections-In-Already-Existing-Environment)
   + [6.2. Adding new Environment Level Monitors and Scoreboard in Already Existing Environment](#62-Adding-new-Environment-Level-Monitors-and-Scoreboard-in-Already-Existing-Environment)
   + [6.3. Adding Driver/Monitor inside Already Existing Agents and Adding New Agents Into Existing Environments](#63-Adding-DriverMonitor-inside-Already-Existing-Agents-and-Adding-New-Agents-Into-Existing-Environments)
-  + [6.4. Adding an Environment as a whole using Create & Stitch or Stitch Process](#64-Adding-an-Environment-as-a-whole-using-CreateStitch-or-Stitch-Process)
+  + [6.4. Adding an Environment as a whole using Create and Stitch or Stitch Process](#64-Adding-an-Environment-as-a-whole-using-Create-and-Stitch-or-Stitch-Process)
 - [7. Directory Structure](#7-Directory-Structure)
 ##
 
@@ -425,7 +425,7 @@ The tool provides the following entries to input details about the environment w
 </p>
 <p align="center">Figure 32</p>
 
-#### 6.4. Adding an Environment as a whole using Create & Stitch or Stitch Process
+#### 6.4. Adding an Environment as a whole using Create and Stitch or Stitch Process
 
 * All the user need to do in order to create and stitch new Environments in an existing top level environment as follows:
   * Open the tool, choose the 'Single & Multi Env VIP'.
