@@ -42,7 +42,10 @@ The UVM template generator provides the user to generate,
 - Single UVM Components.
 - Single and Multi Env VIP as shown below.
 
+<p align="center">
   <img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_mainpage.JPG"/>
+</p>
+<p align="center">Figure 1</p>
 
 ## 3. Building Single or Multi Env VIP
 
