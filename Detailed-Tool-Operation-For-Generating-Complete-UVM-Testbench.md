@@ -475,19 +475,38 @@ Below Figure 37 is an example of the directory structure that gets created when 
 </p>
 <p align="center">Figure 37</p>
 
-* Agents directory: This is the default agents directory. Under this directory the user can find all the required agents which the user created under the environment.
-* Env Package File: This is the Environment package which contains the components used underneath the respective environment.
-* Env File: Single/Top Level Environment file for multi Environment VIP.
-* Sequence Item Package: Al the sequence items used inside this environment is kept in this particular package file. This is segregated from the sequences for compilation process.
-* Sequence Package: This package file contains all the sequences created within this environment. The sequence item package is imported inside this package.
-* Tb Top: This is the top level module file which the tool creates for the user, so that they can integrate the DUT alongside the environment components.
-* Test Package: This is the test package which contains all the test written related to the particular VIP.
-Checkers Directory: This directory contains top level checkers/assertions files etc.
-* Conn_file Directory: This directory contains files related to the environment level connectivity process.
+* Agents directory: This is the default agents directory. Under this directory the user can find all the required agents which the user created under the environment. Under the agent you can find the agent related component files like driver, monitor etc. and also separate directory containing the sequences/stimulus.
+
+* Checkers Directory: This directory contains top level checkers/assertions files etc. 
+
 * Env_interface Directory: This directory contains the interfaces which is created/used at the environment level.
+
 * Env_monitors Directory: This directory contains the monitors that is being created inside the environment.
-* Guidocs Directory: This directory is specially used by the tool to store the environment configuration dump in spreadsheet and also the list files used for compilation/simulation process.
-* Sub-Environment Directory: Based on the user requirement the sub-environment directory is created inside the top level environment. This sub-environment internally contains/follows the same directory structure as how the top level environment follows.
+
+* Guidocs Directory: This directory is specially used by the tool to store the environment configuration dump in spreadsheet format.
+
+* Run Directory: This directory contains 3 different file list, a) Common file list - listing out the UVM related libraries, b) Environment file list - listing out the environment related directory and files to be compiled, c) Tb top file list - containing the top level module.
+
 * Scoreboards Directory: This directory contains the required scoreboard components, checks etc.
+
+* Scripts Directory: For now this directory has a basic tb_setup.sh file which contains environment variables listing out the directory path for each testbench. User can attach this .sh to their main scripts so that, this sets the required simulation environment variables listing out the directory path.
+
 * Tests Directory: This directory will be containing all the tests that is being created for the respective VIP.
-* Trackers Directory: This directory will contain the environment tracker files etc.
+
+* Sub-Environment Directory: Based on the user requirement the sub-environment directory is created inside the top level environment. This sub-environment internally contains/follows the same directory structure as how the top level environment follows.
+
+* Environment Config file: For configuring the environment level setup.
+
+* Environment Macros file: Contains the interface wrapper macro's definition.
+
+* Env File: Single/Top Level Environment file for multi Environment VIP.
+
+* Env Package File: This is the Environment package which contains the components used underneath the respective environment.
+
+* Sequence Item Package: Al the sequence items used inside this environment is kept in this particular package file. This is segregated from the sequences for compilation process.
+
+* Sequence Package: This package file contains all the sequences created within this environment. The sequence item package is imported inside this package.
+
+* Tb Top: This is the top level module file which the tool creates for the user, so that they can integrate the DUT alongside the environment components.
+
+* Test Package: This is the test package which contains all the test written related to the particular VIP.
