@@ -481,19 +481,19 @@ Below Figure 37 is an example of the directory structure that gets created when 
 
 * Env Directory: This directory contains all the environment related files as listed below.
 
-  1. Environment Config file: For configuring the environment level setup.
+  * Environment Config file: For configuring the environment level setup.
 
-  2. Environment Macros file: Contains the interface wrapper macro's definition.
+  * Environment Macros file: Contains the interface wrapper macro's definition.
 
-  3. Env File: Single/Top Level Environment file for multi Environment VIP.
+  * Env File: Single/Top Level Environment file for multi Environment VIP.
 
-  4. Env Package File: This is the Environment package which contains the components used underneath the respective environment.
+  * Env Package File: This is the Environment package which contains the components used underneath the respective environment.
 
-  5. Sequence Item Package: Al the sequence items used inside this environment is kept in this particular package file. This is segregated from the sequences for compilation process.
+  * Sequence Item Package: Al the sequence items used inside this environment is kept in this particular package file. This is segregated from the sequences for compilation process.
 
-  6. Sequence Package: This package file contains all the sequences created within this environment. The sequence item package is imported inside this package.
+  * Sequence Package: This package file contains all the sequences created within this environment. The sequence item package is imported inside this package.
 
-  7. Test Package: This is the test package which contains all the test written related to the particular VIP.
+  * Test Package: This is the test package which contains all the test written related to the particular VIP.
 
 * Env_interface Directory: This directory contains the interfaces which is created/used at the environment level.
 
