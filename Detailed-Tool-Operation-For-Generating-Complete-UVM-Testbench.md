@@ -471,7 +471,7 @@ The tool provides the following entries to input details about the environment w
 Below Figure 37 is an example of the directory structure that gets created when the user creates an entire single [or multiple] environment.
 
 <p align="center">
-<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage31.JPG"/>
+<img src="https://github.com/hellovimo/uvm_testbench_gen/blob/main/Snapshots/8_uvmtbg_cv_guipage31.JPG" height="750" width="450"/>
 </p>
 <p align="center">Figure 37</p>
 
