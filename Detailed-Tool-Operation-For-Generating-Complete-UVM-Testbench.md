@@ -493,6 +493,8 @@ Below Figure 37 is an example of the directory structure that gets created when 
 
   6. Sequence Package: This package file contains all the sequences created within this environment. The sequence item package is imported inside this package.
 
+  7. Test Package: This is the test package which contains all the test written related to the particular VIP.
+
 * Env_interface Directory: This directory contains the interfaces which is created/used at the environment level.
 
 * Env_monitors Directory: This directory contains the monitors that is being created inside the environment.
@@ -510,5 +512,3 @@ Below Figure 37 is an example of the directory structure that gets created when 
 * Tests Directory: This directory will be containing all the tests that is being created for the respective VIP.
 
 * Sub-Environment Directory: Based on the user requirement the sub-environment directory is created inside the top level environment. This sub-environment internally contains/follows the same directory structure as how the top level environment follows.
-
-* Test Package: This is the test package which contains all the test written related to the particular VIP.
