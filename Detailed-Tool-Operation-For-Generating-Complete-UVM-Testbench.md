@@ -479,6 +479,20 @@ Below Figure 37 is an example of the directory structure that gets created when 
 
 * Checkers Directory: This directory contains top level checkers/assertions files etc. 
 
+* Env Directory: This directory contains all the environment related files as listed below.
+
+  1. Environment Config file: For configuring the environment level setup.
+
+  2. Environment Macros file: Contains the interface wrapper macro's definition.
+
+  3. Env File: Single/Top Level Environment file for multi Environment VIP.
+
+  4. Env Package File: This is the Environment package which contains the components used underneath the respective environment.
+
+  5. Sequence Item Package: Al the sequence items used inside this environment is kept in this particular package file. This is segregated from the sequences for compilation process.
+
+  6. Sequence Package: This package file contains all the sequences created within this environment. The sequence item package is imported inside this package.
+
 * Env_interface Directory: This directory contains the interfaces which is created/used at the environment level.
 
 * Env_monitors Directory: This directory contains the monitors that is being created inside the environment.
@@ -491,22 +505,10 @@ Below Figure 37 is an example of the directory structure that gets created when 
 
 * Scripts Directory: For now this directory has a basic tb_setup.sh file which contains environment variables listing out the directory path for each testbench. User can attach this .sh to their main scripts so that, this sets the required simulation environment variables listing out the directory path.
 
+* Tb Directory : This directory contains the tb_top module file which the tool creates for the user, so that they can integrate the DUT alongside the environment components.
+
 * Tests Directory: This directory will be containing all the tests that is being created for the respective VIP.
 
 * Sub-Environment Directory: Based on the user requirement the sub-environment directory is created inside the top level environment. This sub-environment internally contains/follows the same directory structure as how the top level environment follows.
-
-* Environment Config file: For configuring the environment level setup.
-
-* Environment Macros file: Contains the interface wrapper macro's definition.
-
-* Env File: Single/Top Level Environment file for multi Environment VIP.
-
-* Env Package File: This is the Environment package which contains the components used underneath the respective environment.
-
-* Sequence Item Package: Al the sequence items used inside this environment is kept in this particular package file. This is segregated from the sequences for compilation process.
-
-* Sequence Package: This package file contains all the sequences created within this environment. The sequence item package is imported inside this package.
-
-* Tb Top: This is the top level module file which the tool creates for the user, so that they can integrate the DUT alongside the environment components.
 
 * Test Package: This is the test package which contains all the test written related to the particular VIP.
