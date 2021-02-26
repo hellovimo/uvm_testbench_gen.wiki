@@ -499,9 +499,11 @@ Below Figure 37 is an example of the directory structure that gets created when 
 
 * Env_monitors Directory: This directory contains the monitors that is being created inside the environment.
 
+* Filelist Directory: This directory contains 3 different file list, a) Common file list - listing out the UVM related libraries, b) Environment file list - listing out the environment related directory and files to be compiled, c) Tb top file list - containing the top level module.
+
 * Guidocs Directory: This directory is specially used by the tool to store the environment configuration dump in spreadsheet format.
 
-* Run Directory: This directory contains 3 different file list, a) Common file list - listing out the UVM related libraries, b) Environment file list - listing out the environment related directory and files to be compiled, c) Tb top file list - containing the top level module.
+* Run Directory: In this directory user can place the necessary run scripts etc. more of a place holder for simulation.
 
 * Scoreboards Directory: This directory contains the required scoreboard components, checks etc.
 
