@@ -268,7 +268,7 @@ The tool provides the following entries to input details about the environment w
 <p align="center">Figure 22</p>
 
 * Once the user clicks the 'GENERATE CODE' button, the tool starts building all the required directory structures, component files, etc., as specified in the section 7. Directory Structure.
-* One key important thing that gets generated when the tool dumps out is the 'environment configuration dump' inside the 'guidocs' directory. This configuration spreadsheet contains the entire details about what environment the user created, so that the same spread sheet can be re-used for enhancing the environment structure.
+* One key important thing that gets generated when the tool dumps out is the 'environment configuration dump' inside the 'docs' directory. This configuration spreadsheet contains the entire details about what environment the user created, so that the same spread sheet can be re-used for enhancing the environment structure.
 
 ### 5. Load Spreadsheet Approach
 
@@ -479,6 +479,8 @@ Below Figure 37 is an example of the directory structure that gets created when 
 
 * Checkers Directory: This directory contains top level checkers/assertions files etc. 
 
+* Docs Directory: This directory is specially used by the tool to store the environment configuration dump in spreadsheet format.
+
 * Env Directory: This directory contains all the environment related files as listed below.
 
   * Environment Config file: For configuring the environment level setup.
@@ -500,8 +502,6 @@ Below Figure 37 is an example of the directory structure that gets created when 
 * Env_monitors Directory: This directory contains the monitors that is being created inside the environment.
 
 * Filelist Directory: This directory contains 3 different file list, a) Common file list - listing out the UVM related libraries, b) Environment file list - listing out the environment related directory and files to be compiled, c) Tb top file list - containing the top level module.
-
-* Guidocs Directory: This directory is specially used by the tool to store the environment configuration dump in spreadsheet format.
 
 * Run Directory: In this directory user can place the necessary run scripts etc. more of a place holder for simulation.
 
