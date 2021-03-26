@@ -505,6 +505,8 @@ Below Figure 37 is an example of the directory structure that gets created when 
 
 * Filelist Directory: This directory contains 3 different file list, a) Common file list - listing out the UVM related libraries, b) Environment file list - listing out the environment related directory and files to be compiled, c) Tb top file list - containing the top level module.
 
+* Models: In this directory user can place their respective RAL Models, Memory models etc. 
+
 * Run Directory: In this directory user can place the necessary run scripts etc. more of a place holder for simulation.
 
 * Scoreboards Directory: This directory contains the required scoreboard components, checks etc.
